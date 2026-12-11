@@ -10,6 +10,11 @@ import java.io.IOException;
 import java.sql.Connection;
 import javafx.scene.image.Image;
 
+/**
+ * Punto de entrada de Team Time, proyecto final de M03 (Programación) del CFGS DAM.
+ * Escritorio JavaFX para los horarios del personal de PortAventura.
+ * Contexto, pantallas y arranque: ver el README.
+ */
 public class App extends Application {
 
     private static Scene scene;
